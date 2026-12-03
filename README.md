@@ -1,8 +1,3 @@
-<img width="2559" height="1439" alt="image" src="https://github.com/user-attachments/assets/67665ff8-d42c-4d38-bb50-2d128ff14bb9" /><div align="center">
-
-<div style="padding:8px;border-radius:100%;background:white;width:124px;height:124px">
-<img src="docs/logo.png" width=124 height=124  >
-</div>
 
 # OCS 网课助手
 
